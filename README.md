@@ -1,9 +1,9 @@
-# 🚀 Portfólio Executivo de Data Analytics & Inteligência de Negócio (10 Verticais de Mercado)
+# 🚀 Portfólio Executivo de Data Analytics & Inteligência de Negócio (11 Verticais de Mercado)
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Pandas](https://img.shields.io/badge/Pandas-2.1+-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
 [![NumPy](https://img.shields.io/badge/NumPy-1.26+-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
-[![Pytest](https://img.shields.io/badge/Pytest-64%2F64%20Passed%20(100%25)-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org)
+[![Pytest](https://img.shields.io/badge/Pytest-74%2F74%20Passed%20(100%25)-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org)
 [![CI Pipeline](https://github.com/wendellbarbosacosta-cmyk/portfolio-data-analytics-wendell-barbosa/actions/workflows/ci.yml/badge.svg)](https://github.com/wendellbarbosacosta-cmyk/portfolio-data-analytics-wendell-barbosa/actions)
 [![Code Style: PEP 8](https://img.shields.io/badge/Code%20Style-PEP%208-blueviolet?style=for-the-badge)](https://pep8.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -16,16 +16,16 @@
 
 ## 📌 Visão Geral do Portfólio
 
-Este repositório consolida 10 projetos analíticos corporativos *end-to-end* em setores estratégicos da economia: **Fintech & Bancos Digitais**, **Varejo Omnichannel & Supply Chain**, **SaaS B2B & Assinaturas**, **HealthTech & Saúde Suplementar**, **AgTech & Agronegócio de Precisão**, **EnergyTech & Geração Renovável (ONS/CCEE)**, **IndustryTech & Manufatura Inteligente (Indústria 4.0 / ISO 10816-3)**, **Telecomunicações & Redes FTTH (Anatel)**, **Varejo Supermercadista & Ruptura OSA (ShelfSense)** e **Aviação Comercial & Yield RASK/CASK (AeroYield / ANAC / IATA)**.
+Este repositório consolida 11 projetos analíticos corporativos *end-to-end* em setores estratégicos da economia: **Fintech & Bancos Digitais**, **Varejo Omnichannel & Supply Chain**, **SaaS B2B & Assinaturas**, **HealthTech & Saúde Suplementar**, **AgTech & Agronegócio de Precisão**, **EnergyTech & Geração Renovável (ONS/CCEE)**, **IndustryTech & Manufatura Inteligente (Indústria 4.0 / ISO 10816-3)**, **Telecomunicações & Redes FTTH (Anatel)**, **Varejo Supermercadista & Ruptura OSA (ShelfSense)**, **Aviação Comercial & Yield RASK/CASK (AeroYield / ANAC / IATA)** e **Hospitalidade, Redes Hoteleiras & Revenue Management (StayRev / Net RevPAR & Mix OTA)**.
 
 Cada vertical foi desenhada com:
-* **Arcabouço Regulatório e Operacional Real:** Resoluções BACEN CMN nº 2.682 para provisão PCLD, metas contratuais de SLA/OTIF logístico, métricas SaaS B2B (NRR e Onboarding Cliff), diretrizes ANS de sinistralidade (MLR)/LACE Index hospitalar, manejo de fertilidade de solo (Embrapa), regras de *curtailment* ONS/CCEE, padrões mecânicos ISO 10816-3, parâmetros ópticos Anatel, benchmarks de disponibilidade em gôndola (OSA >= 96%) e regulação de pontualidade e assistência ao passageiro (ANAC 400 / IATA D-15).
+* **Arcabouço Regulatório e Operacional Real:** Resoluções BACEN CMN nº 2.682 para provisão PCLD, metas contratuais de SLA/OTIF logístico, métricas SaaS B2B (NRR e Onboarding Cliff), diretrizes ANS de sinistralidade (MLR)/LACE Index hospitalar, manejo de fertilidade de solo (Embrapa), regras de *curtailment* ONS/CCEE, padrões mecânicos ISO 10816-3, parâmetros ópticos Anatel, benchmarks de disponibilidade em gôndola (OSA >= 96%), regulação de pontualidade e assistência ao passageiro (ANAC 400 / IATA D-15) e contabilidade hoteleira internacional (USALI / STR Net RevPAR).
 * **Storytelling Executivo & C-Level:** Resposta analítica quantitativa a 3 perguntas críticas de negócio por projeto com modelagem de retorno de investimento (ROI & Payback simples).
-* **Engenharia de Software e Performance:** Código 100% vetorizado em Pandas/NumPy (eliminando `.apply()` lentos por `np.select`), tipagem estrita com `@dataclass` e `typing`, tratamento de encoding UTF-8 multiplataforma e suite com **64 testes automatizados com `pytest` (100% aprovados)**.
+* **Engenharia de Software e Performance:** Código 100% vetorizado em Pandas/NumPy (eliminando `.apply()` e loops lentos por `np.select`), tipagem estrita com `@dataclass` e `typing`, tratamento de encoding UTF-8 multiplataforma e suite com **74 testes automatizados com `pytest` (100% aprovados)**.
 
 ---
 
-## 📊 Matriz Executiva dos 10 Projetos
+## 📊 Matriz Executiva dos 11 Projetos
 
 | Projeto | Setor de Mercado | Desafio de Negócio | Arcabouço Metodológico | KPI Crítico | Impacto Financeiro / ROI | Repositório Dedicado |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -39,6 +39,7 @@ Cada vertical foi desenhada com:
 | **[08. OptiFiber](./08_optifiber_telecom_ftth/)** | Telecom & Conectividade | Degradação óptica RX (dBm), visitas técnicas e portas ociosas | Telemetria OLT/ONT, Ocupação CTO e Wi-Fi 6 Mesh | Churn Óptico: **4,64% ➔ 1,23%** \| Ocupação: **59,3%** | **R\$ 7,98M/ano** em economia e receita (Payback **5,8m** / ROI **2,1x**) | [Repo OptiFiber](https://github.com/wendellbarbosacosta-cmyk/optifiber-telecom-ftth-projeto) |
 | **[09. ShelfSense](./09_shelfsense_retail_omnichannel/)** | Varejo Omnichannel & Supermercados | Ruptura de gôndola (OSA), estoque envenenado e quebra em perecíveis | DIO (Cobertura), GMROI, DRP Preditivo e Portais RFID | OSA: **94,9%** \| GMROI: **2,61x** \| Quebra: **2,34%** | **R\$ 21,83M/ano** em valor gerado (Payback **2,5m** / ROI **4,85x**) | [Repo ShelfSense](https://github.com/wendellbarbosacosta-cmyk/shelfsense-retail-omnichannel-projeto) |
 | **[10. AeroYield](./10_aeroyield_aviation_analytics/)** | Aviação Comercial & Linhas Aéreas | Spread unitário comprimido por frotas legadas, atrasos e ANAC 400 | RASK, CASK, OTP D-15, Turnaround Digital e QAV | Spread: **+4,57c/ASK** \| OTP: **84,4%** \| Load Factor: **80,4%** | **R\$ 130,4M/ano** em valor gerado (Payback **1,2m** / ROI **10,4x**) | [Repo AeroYield](https://github.com/wendellbarbosacosta-cmyk/aeroyield-aviation-analytics-projeto) |
+| **[11. StayRev](./11_stayrev_hospitality_revpar/)** | Hospitalidade & Redes Hoteleiras | Erosão do Net RevPAR por OTAs (> 55%), No-Show e falta de RMS | RevPAR Bruto vs. Net, Comissões OTA, Pré-Autorização 72h e RMS | Net RevPAR: **R\$ 344,54** \| Share OTA: **53,2%** \| No-Show: **10,45%** | **R\$ 875,3M/ano** recuperados (Payback **1,99m** / ROI **6,04x**) | [Repo StayRev](https://github.com/wendellbarbosacosta-cmyk/stayrev-hospitality-revpar-projeto) |
 
 ---
 
@@ -57,76 +58,47 @@ portfolio-data-analytics-wendell-barbosa/
 ├── 08_optifiber_telecom_ftth/                  # Módulo 8: Telecomunicações & Redes Ópticas FTTH
 ├── 09_shelfsense_retail_omnichannel/           # Módulo 9: Varejo Omnichannel, Ruptura OSA & GMROI
 ├── 10_aeroyield_aviation_analytics/            # Módulo 10: Aviação Comercial, Yield RASK/CASK & OTP D-15
-│   ├── dataset_aviacao_yield_rotas.csv         # Base com 500 rotas comerciais brasileiras
-│   ├── pipeline_aviation_yield_analytics.py    # Pipeline analítico de yield, turnaround e ANAC 400
-│   ├── requirements.txt                        # Dependências específicas do módulo
-│   └── README.md                               # Documentação executiva completa
+├── 11_stayrev_hospitality_revpar/              # Módulo 11: Hospitalidade, Net RevPAR, OTAs & No-Show
+│   ├── dataset_hotelaria_revpar_propriedades.csv
+│   ├── pipeline_hospitality_revpar_analytics.py
+│   ├── requirements.txt
+│   └── README.md
 │
-├── tests/                                      # Suite Completa de Testes Automatizados (64 Testes)
+├── tests/                                      # Suite Completa de Testes Automatizados (74 Testes)
 │   ├── __init__.py
-│   ├── test_credit_risk.py                     # Validação de regras BACEN, ratings e PCLD
-│   ├── test_ecommerce_logistics.py             # Validação de OTIF, subsídios e fretes
-│   ├── test_saas_metrics.py                    # Validação de Health Score, NRR e churn
-│   ├── test_healthcare_analytics.py            # Validação de LACE Index, MLR e glosas
-│   ├── test_agrotech_analytics.py              # Validação de manejo VRT, fertilidade e margens
-│   ├── test_energytech_analytics.py            # Validação de balanço energético, curtailment e BESS
-│   ├── test_industry_oee_analytics.py          # Validação de OEE, ISO 10816 e ROI de IoT Preditiva
-│   ├── test_telecom_ftth_analytics.py          # Validação de atenuação RX, portas CTO e ROI Telecom
-│   ├── test_retail_omnichannel_analytics.py    # Validação de ruptura OSA, GMROI e ROI Varejo
-│   └── test_aviation_yield_analytics.py        # Validação de RASK/CASK, turnaround e ROI Aviação
+│   ├── test_credit_risk.py
+│   ├── test_ecommerce_logistics.py
+│   ├── test_saas_metrics.py
+│   ├── test_healthcare_analytics.py
+│   ├── test_agrotech_analytics.py
+│   ├── test_energytech_analytics.py
+│   ├── test_industry_oee_analytics.py
+│   ├── test_telecom_ftth_analytics.py
+│   ├── test_retail_omnichannel_analytics.py
+│   ├── test_aviation_yield_analytics.py
+│   └── test_hospitality_revpar_analytics.py
 │
-├── .gitignore                                  # Governança de arquivos, dados e caches
-├── LICENSE                                     # Licença MIT Permissiva
-├── pytest.ini                                  # Configuração padronizada do runner de testes
-├── README.md                                   # Documentação central do portfólio
-└── requirements.txt                            # Stack consolidada de dependências
+├── .gitignore
+├── LICENSE
+├── pytest.ini
+├── README.md
+└── requirements.txt
 ```
-
----
-
-## ⚙️ Arquitetura Técnica & Melhores Práticas
-
-* **Vetorização de Alta Performance:** Substituição de loops e `.apply(..., axis=1)` por operações matriciais em NumPy (`np.select`, `np.where`), permitindo processamento em milissegundos.
-* **Governança e Reprodutibilidade:** Seeds fixados (`random_seed=42`) para garantir rastreabilidade completa e auditabilidade estatística.
-* **Tipagem Estrita e Clean Code:** Classes de configuração com `@dataclass(frozen=True)`, tipagem estrita com `typing` e padrões PEP 8.
-* **Confiabilidade com Pytest:** **64 testes automatizados** cobrindo integridade de schema, conformidade matemática e cálculos financeiros de ROI com 100% de taxa de aprovação.
 
 ---
 
 ## 🚀 Instalação e Execução
 
-### 1. Clonar o Repositório
-
 ```bash
 git clone https://github.com/wendellbarbosacosta-cmyk/portfolio-data-analytics-wendell-barbosa.git
 cd portfolio-data-analytics-wendell-barbosa
-```
-
-### 2. Configurar o Ambiente Virtual
-
-```bash
-# Windows (PowerShell)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-
-# Linux / macOS
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Instalar Dependências
-
-```bash
 pip install -r requirements.txt
-```
-
-### 4. Executar os Testes Automatizados (64 Testes)
-
-```bash
 pytest tests/ -v
 ```
 
-### 5. Executar os Pipelines Individuais
+### Executar Pipelines Individuais
 
 ```bash
 python 01_nexusrisk_fintech_credit/pipeline_credit_risk.py
@@ -139,6 +111,7 @@ python 07_forgeiq_industrytech_oee/pipeline_industry_oee_analytics.py
 python 08_optifiber_telecom_ftth/pipeline_telecom_ftth_analytics.py
 python 09_shelfsense_retail_omnichannel/pipeline_retail_omnichannel_analytics.py
 python 10_aeroyield_aviation_analytics/pipeline_aviation_yield_analytics.py
+python 11_stayrev_hospitality_revpar/pipeline_hospitality_revpar_analytics.py
 ```
 
 ---
@@ -153,5 +126,5 @@ python 10_aeroyield_aviation_analytics/pipeline_aviation_yield_analytics.py
 ---
 
 ## 📅 Auditoria e Certificação Técnica
-- **Data da Auditoria e Validação:** 25/11/2026
-- **Status da Validação:** 64/64 testes automatizados aprovados (100%), 10 verticais de mercado com código vetorizado e pipeline CI/CD ativo via GitHub Actions.
+- **Data da Auditoria e Validação:** 30/11/2026
+- **Status da Validação:** 74/74 testes automatizados aprovados (100%), 11 verticais de mercado com código vetorizado e pipeline CI/CD ativo via GitHub Actions.
